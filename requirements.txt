@@ -1,0 +1,4 @@
+# Legacy MediaPipe Hands API; confirm a matching ARM64 wheel for your Pi/Python.
+mediapipe==0.10.21
+opencv-python<5
+pyserial>=3.5,<4
